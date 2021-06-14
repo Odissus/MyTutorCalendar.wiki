@@ -1,0 +1,2 @@
+# Usage
+These files can be self hosted only for the time being. I am working on a secure way to accept people's cookies without compromising anyone. This section has a lot of room to expand once a good way of dealing with that problem is found.
